@@ -1,0 +1,7 @@
+url: https://tpu.contest.codeforces.com
+login: hackit_user_01
+password: YFWMESFZwhH3
+
+also a private group on CF with the ability to send solutions:
+url: https://codeforces.com/group/XA4oYe3fTV
+text @kuzlyaevnikita (tg) if you want to join
